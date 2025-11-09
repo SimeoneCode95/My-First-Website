@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Forum</title>
+    <link rel="stylesheet" href="../CSS/style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital@1&display=swap" rel="stylesheet">
+
+    <div class="brand">The Wasup Forum</div>
+
+<style>
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    
+.mobile-container {
+      max-width: 480px;
+      margin: auto;
+      background-color: #555;
+      height: 500px;
+      color: white;
+      border-radius: 10px;
+    }
+    
+    .topnav2 {
+      overflow: hidden;
+      position: relative;
+
+    }
+    
+    .topnav #myLinks {
+      display: none;
+      color:rgb(6, 126, 56);
+    }
+    
+    .topnav a {
+      color: white;
+      padding: 14px 16px;
+      text-decoration: none;
+      font-size: 17px;
+      display: block;
+    }
+    
+    .topnav a.icon {
+      background: black;
+      display: block;
+      position: absolute;
+      right: 0;
+      top: 0;
+    }
+    
+    .topnav a:hover {
+      background-color: rgb(6, 126, 56);
+      color: black;
+    }
+    
+    .active {
+      background-color: #04AA6D;
+      color: white;
+    }
+
+</style>
+
+  </head>
+
+<body>
+  <div class="topnav"> 
+    <a class="active"  src="../html/main.html" href="../html/main.html">Home</a>
+    <a href="https://simondiamond95.wixsite.com/website" target="_blank">Curiculum Vitae</a> 
+    <a href="../html/SignUp.html" target="_blank">SignUp</a>
+    <a href="../html/LogIn.html">LogIn</a> 
+    <a href="../html/forum.html">Forum</a> 
+    <a href="../html/contact.html">Contact</a> 
+  </div>
+  
+  <header>
+    <!--NavBar Section-->
+      <div class="topnav2">
+        <div id="myLinks">
+          <a href="../html/details.html">Details</a>
+          <a href="../html/Posts.html">Posts</a>
+    </div>
+    </div>
+
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+  <i class="fa fa-bars"></i>
+</a>
+</div>
+
+<div style="padding-left:16px">
+</div>
+  </header>
+
+<!-- End smartphone / tablet look -->
+</div>
+
+<script>
+function myFunction() {
+var x = document.getElementById("myLinks");
+if (x.style.display === "block") {
+  x.style.display = "none";
+} else {
+  x.style.display = "block";
+}
+}
+</script>
+
+    <!--SearchBox Section-->
+    <div class="search-box">
+      <select name=""id="">
+      <option value="Everything">Everything</option>
+      <option value="Titles">Titles</option>
+      <option value="Descriptions">Descriptions</option>
+     </select>
+     <input type="text" name="q" placeholder="search ...">
+     <button><i class="fa fa search"></i></button>
+    </div>
+  </div>
+  </header>
+<div class="container">
+  <div class="subforum">
+    <div class="subforum=title">
+       <h1>General Information</h1>
+    </div>
+    <div class="subforum-row">
+      <div class="subforum-icon subforum-column center">
+       <i class="fa fa-car center"></i>  
+      </div>
+      <div class="subforum-description subforum-column">
+         <h4><a href="#">Description Title</Title></a></h4>
+        <p>Description Content: lets try to be cool,</p>
+    </div>
+    <div class="subforum-stats subforum-column center">
+      <b><a href="">Last post</a></b> by <a href="">JustAUser</a>
+      <br>on <small>25 Sept 2022</small>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!--More-->
+
+<div class="subforum">
+  <div class="subforum-title">
+    <h1>General Information</h1>
+  </div>
+<div class="subforum-row">
+  <div class="subforum-icon subforum-column center">
+    <i class="fa fa-car center"></i>
+  </div>
+  <div class="subforum-description subforum-column">
+    <h4><a href="#"Description Title></a></h4>
+    <p>Description Content: lets try to be cool</p>
+  </div>
+  <div class="subforum-stats subforum-column center">
+    <span> 24 Posts | 12 Topics</span>
+  </div>
+  <div class="subforum-info subforum column">
+    <b><a href="">Last Post</a></b> by <a href="">JustAUser</a>
+    <br>on <small>25 Sept 2022</small>
+  </div>
+</div>
+<hr class="subforum-devider">
+<div class="subforum-row">
+  <div class="subform-icon subforum-column center">
+    <i class="fa far-car center"></i>
+  </div>
+  <div class="subforum-description subforum column">
+    <h4><a href="#">Descritption Title</a></h4>
+    <p>Description Content: </p>
+  </div>
+  <div class="subforum-stats subforum-column center">
+    <span>10 posts | 25 topics</span>
+  </div>
+  <div class="subforum-info subforum-column">
+    <b><a href="#">Last Post</a></b> by <a href="">JustAUser</a>
+    <br>on <small>25 septembre 2020</small>
+  </div>
+</div>
+<hr class="subforum-devider">
+<div class="subforum-row">
+  <div class="subforum-icon subforum-column center">
+   <i class="fa fa-car center"></i>
+  </div>
+  <div class="subforum-description subforum column">
+    <h4><a href="#">Description Title</a></h4>
+    <p>Description content: sadasda</p>
+  </div>
+  <div class="subforum-stats subforum-column center">
+    <span>19 Posts | 2 Topics</span>
+  </div>
+  <div class="subforum-info subforum column">
+    <b><a href="">Last post</a></b> by <a href="">JustAUser</a>
+    <br>on<small>22 octobre 2001</small>
+  </div>
+</div>
+<hr class="subforum-devider">
+<div class="subforum-row">
+  <div class="subforum-icon subforum-column center">
+    <i class="fa fa-car center"></i>
+  </div>
+  <div class="subforum-description subforum-column">
+    <h4><a href="#">Description Title</a></h4>
+    <p>Description Content: sdasdas</p>
+  </div>
+  <div class="subforum-stats subforum-column center">
+     <span> 24 posts | 12 posts</span>
+  </div>
+  <div class="subforum-info subforum-column">
+     <b><a href="">Last post</a></b> by <a href="">JustAUser</a>
+     <br> on <small>24 juin 2021</small>
+   </div>
+ </div>
+</div>
+
+<div class="subforum">
+  <div class="subforum-title">
+    <h1> General Information</h1>
+  </div>
+  <div class="subforum-icon subforum-column center">
+    <i class="fa fa-car center"></i>
+  </div>
+  <div class="subform-description subforum-column">
+    <h4><a href="#">Description Title</a></h4>
+    <p>Description Content: asdsda</p>
+  </div>
+  <div class="subforum-stats subforum-column center">
+    <span>34 posts | 3 topics</span>
+    <div class="subforum-info subforum-column">
+      <b><a href="">Last post</a></b> by <a href="">JustAUser</a>
+      <br>on <small>4 janvier 2001</small>
+    </div>
+  </div>
+  <hr class="subforum-devider">
+  <div class="subforum-row">
+    <div class="subforum-icon subforum-column center">
+      <i class="fa fa-car center"></i>
+    </div>
+     <div class="subforum-description subforum-column">
+      <h4><a href="#">Description Title</a></h4>
+      <p>Description Content: sadasda</p>
+     </div>
+     <div class="subforum-stats subforum-column center">
+      <span>19 posts | 4 topics</span>
+     </div>
+     <div class="subforum-info subforum-column">
+      <b><a href="">Last Post</a></b> by <a href="">JustAUser</a>
+      <br>on <small>23 novembre 2007</small>
+     </div>
+  </div>
+  <hr class="subforum-devider">
+  <div class="subforum-row">
+    <div class="subforum-icon subforum-column center">
+      <i class="fa fa-car center"></i>
+    </div>
+    <div class="subforum-description subforum-column">
+      <h4><a href="#">Description Title</a></h4>
+      <p>Description Content: sdsadsfg</p>
+    </div>
+    <div class="subforum-stats subforum-column center">
+      <span>3 Posts | 4 Topics</span>
+    </div>
+    <div class="subforum-info subforum-column"></div>
+    <b><a href="">Last Post</a></b> by <a href="">JustAUser</a>
+    <br>on <small>26 Sept 2022</small>
+  </div>
+</div>
+
+</div>
+
+ <!----->           
+</div>
+
+<!--Forum Info-->
+<div class="Forum info">
+  <div class="charts">
+    MyForum - Stats &nbsp;<i class="fa fa-bar chart"></i>
+  </div>
+  <span><u>5,369</u>Posts in <u>48</u>Topics by <u>8,234</u> Members.</span><br>
+  <span>Latest post: <b><a href="">Random Post</a></b> on 15 Dec 2021 By <a href="">RandomUser</a></span>.<br>
+  <span>Check <a href="">The lastest posts</a> .</span><br>
+</div>
+
+<footer>
+  <span>&copy; Simeone Stellato | All rights reserved to the original code of Selmi Abderrahim </span>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
